@@ -1,0 +1,33 @@
+@font-face{font-family:'Press Start 2P';src:url(fonts/press-start-2p-400-latin.woff) format('woff');font-weight:400;font-style:normal;font-display:block}
+@font-face{font-family:'VT323';src:url(fonts/vt323-400-latin.woff) format('woff');font-weight:400;font-style:normal;font-display:block}
+/* The packs' shared base, put in front of every widget's own style.css when a pack is built. */
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: transparent; overflow: hidden; }
+body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+img.emote { display: inline-block; vertical-align: middle; }
+/* Reduce motion (the widget's setting, or the computer's): entrances become short fades, and
+   nothing loops. A widget's own CSS can refine this under .reduce-motion. */
+.reduce-motion *, .reduce-motion *::before, .reduce-motion *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 160ms !important;
+}
+
+/* Coin-Op: pixel frames on near-black, Press Start 2P for labels, VT323 for names and text. */
+.w { position: relative; box-sizing: border-box; overflow: hidden; font-family: 'VT323', monospace; color: #fff; line-height: 1.05; text-shadow: 0 0 calc(var(--g) * 1px) currentColor; }
+.pl { background: var(--plate); box-shadow: 0 calc(var(--px) * -1) 0 0 var(--b, var(--c1)), 0 var(--px) 0 0 var(--b, var(--c1)), calc(var(--px) * -1) 0 0 0 var(--b, var(--c1)), var(--px) 0 0 0 var(--b, var(--c1)); }
+.pf { font-family: 'Press Start 2P', monospace; }
+.sp { display: block; flex: none; shape-rendering: crispEdges; }
+.ell { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+@keyframes blink { 50% { opacity: .2; } }
+.bk { animation: blink 1s steps(1, end) infinite; }
+
+.wrap { position: absolute; inset: 0; padding: 8px; }
+.box { height: 94px; padding: 12px 22px; display: flex; flex-direction: column; justify-content: space-between; }
+.top { display: flex; justify-content: space-between; gap: 16px; font-size: calc(16px * var(--fs)); }
+.ttl { color: var(--c1); min-width: 0; }
+.num { color: var(--c2); white-space: nowrap; }
+.bar { display: flex; gap: 4px; height: 34px; }
+.k { flex: 1; background: #23233F; }
+.k.on { background: var(--c4); }
+.k.hot { background: var(--c2); animation: blink 1s steps(1, end) infinite; }

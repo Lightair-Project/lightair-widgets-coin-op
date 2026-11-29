@@ -1,0 +1,57 @@
+{
+ "id": "io.github.lightair-project.coin-op",
+ "name": "Coin-Op",
+ "version": "1.0.0",
+ "lightair": ">=1.1 <2",
+ "licence": "MIT AND OFL-1.1",
+ "author": "Lightair",
+ "description": "A retro pixel-arcade set: coin-drop alerts, chat, recent events, a high-score table of top supporters, falling pixel emotes, a goal made of blocks, a countdown, a ticker, socials and a lives counter, in chunky pixel frames with a four-colour palette and optional CRT glow.",
+ "platforms": [
+  "macos",
+  "windows",
+  "ios",
+  "android"
+ ],
+ "contents": [
+  {
+   "kind": "widget",
+   "path": "widgets/emote-rain"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/alerts"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/chat"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/recent"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/highscores"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/goal"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/countdown"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/ticker"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/socials"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/lives"
+  }
+ ]
+}

@@ -1,0 +1,118 @@
+{
+ "title": {
+  "type": "text",
+  "label": "Label",
+  "value": "LIVES",
+  "group": "Lives"
+ },
+ "start": {
+  "type": "number",
+  "label": "Start with",
+  "value": 3,
+  "min": 0,
+  "max": 99,
+  "group": "Lives"
+ },
+ "step": {
+  "type": "number",
+  "label": "Step",
+  "value": 1,
+  "min": 1,
+  "group": "Lives"
+ },
+ "increment": {
+  "type": "button",
+  "label": "+ 1 UP",
+  "value": "",
+  "group": "Lives"
+ },
+ "decrement": {
+  "type": "button",
+  "label": "- Lose a life",
+  "value": "",
+  "group": "Lives"
+ },
+ "reset": {
+  "type": "button",
+  "label": "Reset to 0",
+  "value": "",
+  "group": "Lives"
+ },
+ "palette": {
+  "type": "dropdown",
+  "label": "Palette",
+  "value": "arcade",
+  "options": {
+   "arcade": "Arcade",
+   "sunset": "Sunset",
+   "ice": "Ice",
+   "amber": "Amber"
+  },
+  "group": "Look"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Accent (yellow)",
+  "value": "#FFD93B",
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 130,
+  "step": 5,
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 92,
+  "min": 40,
+  "max": 100,
+  "step": 1,
+  "group": "Look"
+ },
+ "pixelScale": {
+  "type": "dropdown",
+  "label": "Pixel scale",
+  "value": "4",
+  "options": {
+   "3": "Fine (3)",
+   "4": "Normal (4)",
+   "6": "Chunky (6)"
+  },
+  "group": "CRT"
+ },
+ "scanlines": {
+  "type": "checkbox",
+  "label": "Scanlines",
+  "value": true,
+  "group": "CRT"
+ },
+ "crtCurve": {
+  "type": "slider",
+  "label": "CRT curve",
+  "value": 50,
+  "min": 0,
+  "max": 100,
+  "step": 5,
+  "group": "CRT"
+ },
+ "glow": {
+  "type": "slider",
+  "label": "Glow",
+  "value": 6,
+  "min": 0,
+  "max": 14,
+  "step": 1,
+  "group": "CRT"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}

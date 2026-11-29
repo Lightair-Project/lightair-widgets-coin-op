@@ -1,0 +1,33 @@
+@font-face{font-family:'Press Start 2P';src:url(fonts/press-start-2p-400-latin.woff) format('woff');font-weight:400;font-style:normal;font-display:block}
+@font-face{font-family:'VT323';src:url(fonts/vt323-400-latin.woff) format('woff');font-weight:400;font-style:normal;font-display:block}
+/* The packs' shared base, put in front of every widget's own style.css when a pack is built. */
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: transparent; overflow: hidden; }
+body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+img.emote { display: inline-block; vertical-align: middle; }
+/* Reduce motion (the widget's setting, or the computer's): entrances become short fades, and
+   nothing loops. A widget's own CSS can refine this under .reduce-motion. */
+.reduce-motion *, .reduce-motion *::before, .reduce-motion *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 160ms !important;
+}
+
+/* Coin-Op: pixel frames on near-black, Press Start 2P for labels, VT323 for names and text. */
+.w { position: relative; box-sizing: border-box; overflow: hidden; font-family: 'VT323', monospace; color: #fff; line-height: 1.05; text-shadow: 0 0 calc(var(--g) * 1px) currentColor; }
+.pl { background: var(--plate); box-shadow: 0 calc(var(--px) * -1) 0 0 var(--b, var(--c1)), 0 var(--px) 0 0 var(--b, var(--c1)), calc(var(--px) * -1) 0 0 0 var(--b, var(--c1)), var(--px) 0 0 0 var(--b, var(--c1)); }
+.pf { font-family: 'Press Start 2P', monospace; }
+.sp { display: block; flex: none; shape-rendering: crispEdges; }
+.ell { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+@keyframes blink { 50% { opacity: .2; } }
+.bk { animation: blink 1s steps(1, end) infinite; }
+
+.wrap { position: absolute; inset: 0; padding: 8px; font-size: calc(30px * var(--fs)); line-height: 1; }
+.box { height: 384px; padding: 16px 18px; overflow: hidden; }
+.hd { font-size: calc(16px * var(--fs)); color: var(--c1); height: 30px; display: flex; justify-content: space-between; align-items: center; border-bottom: 2px dashed #3B3B60; margin-bottom: 6px; }
+.live { color: var(--c4); }
+.r { display: flex; align-items: center; gap: 12px; height: 57px; }
+.r .sp { width: 28px; height: 28px; }
+.nm { flex: 1; min-width: 0; }
+.v { font-size: calc(16px * var(--fs)); white-space: nowrap; }
+.empty { color: #8C8EB4; padding-top: 20px; text-align: center; }
